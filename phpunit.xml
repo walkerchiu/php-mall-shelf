@@ -1,0 +1,28 @@
+<phpunit>
+
+    <testsuites>
+        <testsuite name="Unit">
+            <directory suffix="ProductTest.php">./tests/Entities</directory>
+            <directory suffix="ProductLangTest.php">./tests/Entities</directory>
+            <directory suffix="ProductFormRequestTest.php">./tests/Forms</directory>
+
+            <directory suffix="CatalogTest.php">./tests/Entities</directory>
+            <directory suffix="CatalogLangTest.php">./tests/Entities</directory>
+            <directory suffix="CatalogFormRequestTest.php">./tests/Forms</directory>
+
+            <directory suffix="StockTest.php">./tests/Entities</directory>
+            <directory suffix="StockLangTest.php">./tests/Entities</directory>
+            <directory suffix="StockFormRequestTest.php">./tests/Forms</directory>
+        </testsuite>
+        <testsuite name="Feature">
+            <directory suffix="ProductRepositoryTest.php">./tests/Repositories</directory>
+            <directory suffix="CatalogRepositoryTest.php">./tests/Repositories</directory>
+            <directory suffix="StockRepositoryTest.php">./tests/Repositories</directory>
+        </testsuite>
+    </testsuites>
+    <php>
+        <env name="DB_CONNECTION" value="sqlite"/>
+        <env name="DB_DATABASE" value=":memory:"/>
+    </php>
+
+</phpunit>
